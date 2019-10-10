@@ -21,5 +21,10 @@ The identified and filtered 3' ends are overlapped with annotations provided by 
 Ends that do not overlap with any of the existing annotations (non-overlapping ends) are probed further. 
 
 ## 5. Identification of intergenic ends
+
+RNAseq datasets provided by the user are used in order to probe for potential distal 3' ends. Genes with continuous downstream RNAseq signal are identified. Presence of non-overlapping ends (identified in the step above) are checked for in addition to presence of RNAseq signal. 
+
+In case of presence of RNAseq and identified 3' ends; the corresponding end is annotated as an intergenic end. 
+
 ## 6. Identification of high confidence ends
 ## 7. Creation of counting windows
