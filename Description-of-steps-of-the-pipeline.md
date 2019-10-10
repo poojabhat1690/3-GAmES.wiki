@@ -31,3 +31,4 @@ In case of presence of RNAseq and identified 3' ends; the corresponding end is a
 In order to identify the most-used 3' ends/isoforms and to filter out spurious 3' ends - for each each gene, identified ends were ranked by counts and ends that did not exceed 10% of the total signal were removed. 
 
 ## 7. Creation of counting windows
+
