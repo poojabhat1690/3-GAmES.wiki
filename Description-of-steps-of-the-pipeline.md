@@ -9,8 +9,14 @@ This step involves trimming of adapters, trimming of low quality bases form the 
 
 Poly(A) - trimmed reads are mapped to the genome and filtered using SLAMdunk/NextGenMapper (https://github.com/t-neumann/slamdunk). 
 
-Priming sites were identified as genomic positions where 3' end of reads mapped. Consecutive priming sites were merged.  
+Priming sites were identified as genomic positions where 3' end of reads mapped. Consecutive sites were merged.  
+
 ## 3. Removal of internal priming sites 
+
+Priming sites could arise due to priming of oligoDt to mRNA poly(A) tails or to long A stretches in the genome (Internal priming). To exclude the latter, a thresold on the fraction of downstream As is imposted. Priming sites with <0.24 downstream A fraction (for sites with no upstream poly(A) site) and <0.36 downstream A fraction (for sites with upstream poly(A) signal). 
+
+At the moment - known poly(A) signalfor mammals and zebrafish are included in the list. 
+
 ## 4. Assigning to annotations
 ## 5. Identification of intergenic ends
 ## 6. Identification of high confidence ends
