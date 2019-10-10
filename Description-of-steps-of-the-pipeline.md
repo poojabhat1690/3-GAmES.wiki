@@ -8,6 +8,7 @@ This step involves trimming of adapters, trimming of low quality bases form the 
 ## 2. Identification of priming sites
 
 Poly(A) - trimmed reads are mapped to the genome and filtered using SLAMdunk/NextGenMapper (https://github.com/t-neumann/slamdunk). 
+
 Priming sites were identified as genomic positions where 3' end of reads mapped. Consecutive priming sites were merged.  
 ## 3. Removal of internal priming sites 
 ## 4. Assigning to annotations
