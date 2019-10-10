@@ -1,7 +1,7 @@
 # 3' GAmES consists of the following steps:
 
 
-1. Pre-processing
+## 1. Pre-processing
 
 2. Identification of priming sites
 3. Removal of internal priming sites 
