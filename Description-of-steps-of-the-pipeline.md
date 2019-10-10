@@ -3,9 +3,11 @@
 
 ## 1. Pre-processing
 
-2. Identification of priming sites
-3. Removal of internal priming sites 
-4. Assigning to annotations
-5. Identification of intergenic ends
-6. Identification of high confidence ends
-7. Creation of counting windows
+This step involves trimming of adapters, trimming of low quality bases form the 5' end (in our experience 12 bases while using quantseq 3' end sequencing), selection of reads that run into poly(A) (>5As - denoting potential ends of transcripts), trimming of poly(A)s from the 3' end. 
+
+## 2. Identification of priming sites
+## 3. Removal of internal priming sites 
+## 4. Assigning to annotations
+## 5. Identification of intergenic ends
+## 6. Identification of high confidence ends
+## 7. Creation of counting windows
