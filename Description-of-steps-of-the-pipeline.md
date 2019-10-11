@@ -32,3 +32,6 @@ In order to identify the most-used 3' ends/isoforms and to filter out spurious 3
 
 ## 7. Creation of counting windows
 
+The peaks obtained using 3' End sequencing are ~250nts wide. In order to distinguish between alternative 3' ends of the same gene - 250nt windows for each of the high confidence ends created. Counting windows are created for ENSEMBL annotations and merged with counting windows created using high confidence ends. Additional 250 nucleotide windows are also added for potentially poly adenylated non coding RNA species - "antisense, bidrectional_promoter_lncRNA, lincRNA, macro_lncRNA, processed_transcript, sense_intronic, sense_overlapping". 
+
+These coordinates of these counting windows as 3' end isoforms to obtain 3' end isoform specific expression. 
