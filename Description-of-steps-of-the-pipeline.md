@@ -15,7 +15,7 @@ Priming sites could arise due to priming of oligoDt to mRNA poly(A) tails or to 
 At the moment - known poly(A) signal for mammals and zebrafish are included in the list. 
 
 ![primingsites](https://user-images.githubusercontent.com/10447901/66650857-e4577400-ec31-11e9-8cc3-2cf72a097ecc.png)
-
+![internalPriming](https://user-images.githubusercontent.com/10447901/66651390-2fbe5200-ec33-11e9-8bc0-3b8282f7a125.png)
 
 ## 4. Assigning to annotations
 
