@@ -16,7 +16,7 @@ Priming sites could arise due to priming of oligoDt to mRNA poly(A) tails or to 
 
 To exclude internal priming sites, a threshold on the fraction of downstream As is imposted. Priming sites with <0.24 downstream A fraction (for sites with no upstream poly(A) site) and <0.36 downstream A fraction (for sites with upstream poly(A) signal). 
 
-![strategy_internalPriming](https://user-images.githubusercontent.com/10447901/66651979-b9baea80-ec34-11e9-860a-d4630b58d635.png)
+![strategy_internalPriming](https://user-images.githubusercontent.com/10447901/66651979-b9baea80-ec34-11e9-860a-d4630b58d635.png=100x20)
 
 At the moment - known poly(A) signal for mammals and zebrafish are included in the list. 
 
