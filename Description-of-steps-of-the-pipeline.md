@@ -16,7 +16,7 @@ At the moment - known poly(A) signal for mammals and zebrafish are included in t
 
 ![primingsites](https://user-images.githubusercontent.com/10447901/66650857-e4577400-ec31-11e9-8cc3-2cf72a097ecc.png)
 ![internalPriming](https://user-images.githubusercontent.com/10447901/66651390-2fbe5200-ec33-11e9-8bc0-3b8282f7a125.png)
-[strategy_internalPriming.pdf](https://github.com/poojabhat1690/3-GAmES/files/3717560/strategy_internalPriming.pdf)
+
 ## 4. Assigning to annotations
 
 The identified and filtered 3' ends are overlapped with annotations provided by the user  in the following order UTR(ENSEMBL and RefSeq) --> Exon --> Intron.
