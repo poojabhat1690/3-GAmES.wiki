@@ -11,7 +11,7 @@ Priming sites were identified as genomic positions where 3' end of reads mapped.
 ## 3. Removal of internal priming sites 
 
 Priming sites could arise due to priming of oligoDt to mRNA poly(A) tails or to long A stretches in the genome (Internal priming). 
-![primingsites](https://user-images.githubusercontent.com/10447901/66650857-e4577400-ec31-11e9-8cc3-2cf72a097ecc.png)
+![primingsites](https://user-images.githubusercontent.com/10447901/66650857-e4577400-ec31-11e9-8cc3-2cf72a097ecc.png){ width=50% }
 ![internalPriming](https://user-images.githubusercontent.com/10447901/66651390-2fbe5200-ec33-11e9-8bc0-3b8282f7a125.png)
 
 To exclude internal priming sites, a threshold on the fraction of downstream As is imposted. Priming sites with <0.24 downstream A fraction (for sites with no upstream poly(A) site) and <0.36 downstream A fraction (for sites with upstream poly(A) signal). 
