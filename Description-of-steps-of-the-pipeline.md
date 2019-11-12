@@ -1,6 +1,6 @@
 # 3' GAmES consists of the following steps:
-
-This step involves trimming of adapters, trimming of low quality bases form the 5' end (in our experience 12 bases while using quantseq 3' end sequencing), selection of reads that run into poly(A) (>5As - denoting potential ends of transcripts), trimming of poly(A)s from the 3' end. 
+## 1. Preprocessing
+This step involves trimming of adapters, trimming of low quality bases form the 5' end, selection of reads that run into poly(A) (>5As - denoting potential ends of transcripts), trimming of poly(A)s from the 3' end. 
 
 ## 2. Identification of priming sites
 
